@@ -4,10 +4,12 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/guna5045/DSA-Problems/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/guna5045/DSA-Problems/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/guna5045/DSA-Problems/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/guna5045/DSA-Problems/tree/master/0268-missing-number) |
 ## Math
 |  |
