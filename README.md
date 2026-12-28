@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/guna5045/DSA-Problems/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/guna5045/DSA-Problems/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/guna5045/DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/guna5045/DSA-Problems/tree/master/0268-missing-number) |
 ## Hash Table
@@ -28,6 +29,11 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/guna5045/DSA-Problems/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/guna5045/DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/guna5045/DSA-Problems/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/guna5045/DSA-Problems/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
